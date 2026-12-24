@@ -17,3 +17,15 @@ and HR personas. Mock error/conflict scenarios are available for stale writes.
 
 - Acceptance: endpoint inputs and responses are validated at the contract boundary.
 - Acceptance: the mock and real adapter surfaces share the same UI-facing contracts.
+
+## F04 Rules engine
+
+Added pure domain functions for assessment-area visibility and scales, education reason
+and role-block visibility, supported contract languages, date-only validation, interim
+assessment-date bounds, prior-interim ordering, and final-letter termination-date equality.
+
+- Acceptance: assessment-area visibility and scales follow the domain rules table.
+- Acceptance: role-block, education-reason, and language rules are represented as pure
+  domain functions.
+- Acceptance: date-only validation covers invalid calendar dates, leap years, month ends,
+  interim bounds, prior-interim ordering, and final termination-date equality.
