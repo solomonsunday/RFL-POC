@@ -1,0 +1,20 @@
+{
+  "shell": {
+    "appName": "Letter Assistant",
+    "appDescription": "Reference letter assistant",
+    "loading": "Loading",
+    "userName": "Alex Morgan",
+    "userInitials": "AM",
+    "menuToggle": "Toggle navigation",
+    "newChat": "New chat",
+    "recentChats": "Recent chats",
+    "referenceLetterRequest": "Reference letter request",
+    "feedback": "Provide app feedback",
+    "messagePlaceholder": "Message AI",
+    "disclaimer": "The assistant uses AI and can make mistakes; the user is responsible for what they enter and use; do not enter client, personal or confidential data.",
+    "closePanel": "Close contextual panel",
+    "openPanel": "Open contextual panel",
+    "panelTitle": "Role information",
+    "panelEmpty": "Select an item to see contextual information."
+  }
+}
