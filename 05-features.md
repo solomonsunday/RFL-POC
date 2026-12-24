@@ -9,6 +9,7 @@ Read AGENTS.md, docs/04-contracts.md and the docs listed for feature <ID> in doc
 Implement feature <ID> only. First give me: a short plan, the files you will create or change,
 the tests you will write, and any conflicts or open questions. Wait for my approval.
 After implementing, run the checks in AGENTS.md and show the results against each acceptance criterion.
+Document the feature that has been done in the doc: 07.
 ```
 
 ## Phase 1: Foundations
@@ -17,7 +18,6 @@ After implementing, run the checks in AGENTS.md and show the results against eac
 
 Scaffold, folder layout, strict TS, ESLint with import-boundary rules, Prettier, Vitest, Playwright, MSW, env validation, CI pipeline, standalone container build.
 **Accept:** all check commands pass on a clean clone; CI fails on type, lint or test errors; no secret in the client bundle.
-Document the feature that has been done in the doc: 07.
 **Also ask for:** internal package registry, CI platform, approved base image.
 
 ### F01 Theme and app shell (M) · depends F00 · docs: 02

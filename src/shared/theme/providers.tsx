@@ -6,6 +6,7 @@ import { ThemeProvider } from "@mui/material/styles";
 import { NextIntlClientProvider } from "next-intl";
 import type { ReactNode } from "react";
 import { theme } from "./theme";
+import { StoreProvider } from "@/store/StoreProvider";
 
 type ProvidersProps = {
   children: ReactNode;
@@ -15,13 +16,15 @@ type ProvidersProps = {
 
 export function Providers({ children, locale, messages }: ProvidersProps) {
   return (
-    <AppRouterCacheProvider options={{ enableCssLayer: true }}>
-      <NextIntlClientProvider locale={locale} messages={messages}>
-        <ThemeProvider theme={theme}>
-          <CssBaseline />
-          {children}
-        </ThemeProvider>
-      </NextIntlClientProvider>
-    </AppRouterCacheProvider>
+    <StoreProvider>
+      <AppRouterCacheProvider options={{ enableCssLayer: true }}>
+        <NextIntlClientProvider locale={locale} messages={messages}>
+          <ThemeProvider theme={theme}>
+            <CssBaseline />
+            {children}
+          </ThemeProvider>
+        </NextIntlClientProvider>
+      </AppRouterCacheProvider>
+    </StoreProvider>
   );
 }

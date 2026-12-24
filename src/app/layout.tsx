@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import messages from "../messages/en.json";
 import { Providers } from "../shared/theme/providers";
+import { Suspense } from "react";
 import "./globals.css";
 
 export const instant = false;
@@ -28,9 +29,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Providers locale="en" messages={messages}>
-          {children}
-        </Providers>
+        <Suspense fallback={null}>
+          <Providers locale="en" messages={messages}>
+            {children}
+          </Providers>
+        </Suspense>
       </body>
     </html>
   );
